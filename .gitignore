@@ -1,0 +1,31 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.python-version
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.flaskenv
+*.env.local
+
+# Databases
+*.db
+*.sqlite3
+
+# IDE / Editor specific
+.vscode/
+.idea/
+
+# Distribution / Build
+dist/
+build/
+*.egg-info/
+
